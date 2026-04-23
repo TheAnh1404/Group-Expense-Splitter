@@ -1,0 +1,92 @@
+.toastWrapper {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 50;
+  animation: slideIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.toast {
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  max-width: 24rem;
+  width: 100%;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(8px);
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.textGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-weight: 800;
+  font-size: 0.9375rem;
+}
+
+.link {
+  font-size: 0.8125rem;
+  text-decoration: underline;
+  margin-top: 0.25rem;
+  opacity: 0.8;
+  transition: opacity 0.2s;
+}
+
+.link:hover {
+  opacity: 1;
+}
+
+.closeBtn {
+  opacity: 0.5;
+  transition: opacity 0.2s;
+  margin-left: 1rem;
+  font-weight: 800;
+  font-size: 1.25rem;
+  line-height: 1;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+.closeBtn:hover {
+  opacity: 1;
+}
+
+/* Status themes */
+.pending {
+  background-color: rgba(254, 243, 199, 0.95);
+  border: 1px solid #fde68a;
+  color: #92400e;
+}
+
+.success {
+  background-color: rgba(209, 250, 229, 0.95);
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+}
+
+.failed {
+  background-color: rgba(254, 226, 226, 0.95);
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}

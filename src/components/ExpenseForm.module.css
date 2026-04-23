@@ -1,0 +1,234 @@
+.card {
+  padding: 2rem;
+  background-color: var(--surface-container-lowest);
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--surface-container-high);
+  width: 100%;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--on-surface);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.field {
+  margin-bottom: 1.25rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--on-surface-variant);
+  margin-bottom: 0.5rem;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--outline-variant);
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  transition: all 0.2s;
+  background-color: var(--surface-bright);
+  color: var(--on-surface);
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--tertiary-fixed);
+}
+
+/* ─── Amount Input ─── */
+.amountInputWrapper {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--outline-variant);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  transition: all 0.2s;
+  background-color: var(--surface-bright);
+}
+
+.amountInputWrapper:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--tertiary-fixed);
+}
+
+.amountPrefix {
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: var(--primary);
+  background-color: var(--surface-container);
+  border-right: 1px solid var(--outline-variant);
+  user-select: none;
+}
+
+.amountInput {
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+.amountInput:focus {
+  box-shadow: none;
+}
+
+/* ─── Mono Font for Addresses ─── */
+.inputMono {
+  font-family: 'Courier New', monospace;
+  font-size: 0.8rem;
+  letter-spacing: -0.02em;
+}
+
+/* ─── Participant Row ─── */
+.participantRow {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  align-items: center;
+}
+
+.participantRow .input {
+  flex: 1;
+}
+
+/* ─── Generate Random Address Button ─── */
+.generateBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0;
+  border: 1px solid var(--secondary-container);
+  background-color: var(--secondary-container);
+  color: var(--on-secondary-container);
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.generateBtn:hover {
+  background-color: var(--secondary);
+  color: var(--on-secondary);
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(0, 107, 95, 0.25);
+}
+
+.generateBtn:active {
+  transform: scale(0.95);
+}
+
+/* ─── Remove Button ─── */
+.removeBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0;
+  color: var(--error);
+  background-color: var(--error-container);
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.removeBtn:hover {
+  background-color: #ffc2bb;
+  transform: scale(1.05);
+}
+
+/* ─── Add Participant ─── */
+.addBtn {
+  color: var(--primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.addBtn:hover {
+  text-decoration: underline;
+}
+
+/* ─── Split Preview ─── */
+.splitPreview {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--secondary-container);
+  border-radius: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--on-secondary-container);
+  margin-bottom: 1rem;
+  animation: fadeIn 0.3s ease;
+}
+
+/* ─── Submit Button ─── */
+.submitBtn {
+  width: 100%;
+  padding: 1rem;
+  background-color: var(--primary);
+  color: var(--on-primary);
+  border-radius: 0.75rem;
+  border: none;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background-color: var(--tertiary);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(2, 0, 167, 0.2);
+}
+
+.submitBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ─── Spinner ─── */
+.spinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: var(--on-primary);
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+/* ─── Animations ─── */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
